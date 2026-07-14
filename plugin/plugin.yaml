@@ -1,0 +1,6 @@
+name: automem
+version: 0.1.0
+description: "Agent-native, token-efficient long-horizon memory (Stanford AutoMem). Gives the agent an explicit file-system action space (store/recall/compact) so it actively curates a compact scratchpad instead of flooding the context window with raw history. Per-session, profile-aware, no API keys."
+author: "Peter (lesterppo)"
+hooks:
+  - on_session_end

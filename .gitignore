@@ -1,0 +1,6 @@
+# Hermes runtime state (never commit)
+automem_data/
+__pycache__/
+*.pyc
+*.json.bak
+.DS_Store
